@@ -1,0 +1,23 @@
+.git
+.gitignore
+*.log
+*.md
+
+# Root .env has secrets — injected at runtime via Cloud Run / Secret Manager
+.env
+
+# Local override files
+.env.local
+frontend/.env.local
+frontend/.env.*.local
+
+# Dependencies (reinstalled inside the container)
+node_modules
+frontend/node_modules
+
+# Vite build output (rebuilt inside the container)
+frontend/dist
+
+# Editor / OS noise
+.DS_Store
+.vscode
